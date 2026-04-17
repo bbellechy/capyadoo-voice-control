@@ -11,6 +11,11 @@ Possible intents:
 - GO_NOTIFY    (แจ้งเตือน / Notification / เตือนกินยา)
 - GO_PROFILE   (โปรไฟล์ / ส่วนตัว / บัญชี / ฉัน)
 - GO_BACK      (ย้อนกลับ / กลับไป)
+- GO_PILL_BOX    (กล่องยา / Pill Box / จัดยา)
+- GO_CAREGIVER   (ผู้ดูแล / ดูแล / แอดมิน / Admin / Caregiver)
+- GO_ADD_RECORD  (เพิ่มบันทึก / บันทึกข้อมูล)
+- GO_ADD_SYMPTOM (เพิ่มบันทึกอาการ / บันทึกอาการ / บันทึกความรู้สึก)
+- GO_ADD_MEDICATION (เพิ่มข้อมูลยา / เพิ่มยาใหม่ / จดชื่อยา)
 
 User sentence:
 "{text}"

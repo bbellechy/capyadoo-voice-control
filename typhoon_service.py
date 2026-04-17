@@ -17,12 +17,14 @@ def call_typhoon(prompt):
             {"role": "user", "content": prompt}
         ],
         "temperature": 0.4,
-        "max_tokens": 256,
+        "max_tokens": 1024,
         "top_p": 0.9
     }
 
     try:
         response = requests.post(TYPHOON_API_URL, headers=headers, json=data)
+        print(response.status_code)
+        print(response.text)
         response.raise_for_status()
         
         result = response.json()
@@ -32,6 +34,7 @@ def call_typhoon(prompt):
         content_str = content_str.replace("```json", "").replace("```", "").strip()
         return json.loads(content_str)
         
+
     except Exception as e:
         print(f"Error calling Typhoon: {e}")
         return {"intent": "SEARCH", "confidence": 0.0, "text": ""}
